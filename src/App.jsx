@@ -157,7 +157,7 @@ const PORTFOLIO_DATA = {
   personal: {
     name: "Chandan Shinde",
     initials: "CS",
-    location: "Pune, IN",
+    location: "Mumbai, IN",
     estYear: "2021",
     role: "Senior Software Engineer",
     careerStartDate: "2021-08-01", 
@@ -171,8 +171,8 @@ const PORTFOLIO_DATA = {
   
   about: {
     title: "Who Am I?",
-    intro: "I'm a seasoned Software Engineer with hardcore experience in designing and developing robust solutions with focus on measurable outcomes — faster APIs, safer systems, and less friction for users.",
-    description: "My work spans across Java Springboot Development, SaaS migrations, Test Automation, JVM & SQL performance tuning, and security hardening. I don't just write software; I architect systems that scale.",
+    intro: "I'm a Senior Software Engineer building event-driven, CQRS-based microservices for financial settlement systems that process thousands of transactions daily.",
+    description: "My current work focuses on Java 21, Spring Boot, MyBatis, Microsoft SQL Server, and Azure. I build reliable services and data flows for settlement processing, with a focus on correctness, resilience, and performance.",
     visionQuote: "To forge a better future for humanity through the limitless power of code and innovation."
   },
 
@@ -184,34 +184,44 @@ const PORTFOLIO_DATA = {
         title: "Core Development",
         iconType: "Code",
         colorKey: "primary",
-        items: ["Java (8-21)", "Spring Boot", "Python", "SQL"]
+        items: ["Java 21", "Spring Boot", "MyBatis"]
       },
       {
         title: "Data & Storage",
         iconType: "Database",
         colorKey: "secondary",
-        items: ["SQL Server", "JPA / Hibernate", "Query Optimization"]
+        items: ["Microsoft SQL Server", "SQL", "Query Optimization"]
       },
       {
         title: "Architecture",
         iconType: "Server",
         colorKey: "accent",
-        items: ["Microservices", "REST API", "JVM", "Web Security"]
+        items: ["Microservices", "Event-Driven Architecture", "CQRS", "REST APIs"]
       },
       {
         title: "DevOps & Tools",
         iconType: "Terminal",
         colorKey: "gray",
-        items: ["CI/CD", "Git & Maven", "Junit / Mockito", "Docker / Azure"]
+        items: ["Azure", "CI/CD", "Git & Maven", "JUnit / Mockito", "Docker"]
       }
     ]
   },
 
   experience: [
     {
+      role: "Java Developer - Director",
+      company: "Morgan Stanley",
+      period: "09/2026 - Present",
+      points: [
+        "Working on a global scale event driven application for trade settlements"
+      ],
+      techStack: ["Java", "Spring Boot", "Azure", "Optimization", "Event Driven Architecture", "CQRS"],
+      isCurrent: true
+    },
+    {
       role: "Software Engineer - BA4",
       company: "Barclays",
-      period: "08/2024 - Present",
+      period: "08/2024 - 08/2026",
       points: [
         "Enabled SaaS migration of £60B+ AUM platform, cutting maintenance costs by 40%.",
         "Improved API response by 40% (500ms to 300ms) via Spring Boot caching & JVM tuning.",
