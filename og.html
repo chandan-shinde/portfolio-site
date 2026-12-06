@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1200, height=630, initial-scale=1.0">
+    <title>OG Image Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Specific font for that tech look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-950 flex items-center justify-center h-screen w-screen overflow-hidden m-0">
+
+    <!-- The Card Container (1200x630 is standard OG size) -->
+    <div class="relative w-[1200px] h-[630px] bg-slate-950 overflow-hidden flex items-center shadow-2xl">
+        
+        <!-- Background Gradients -->
+        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_0%_0%,_#4c1d95_0%,_transparent_50%)] opacity-40"></div>
+        <div class="absolute bottom-0 right-0 w-[800px] h-[800px] bg-cyan-900/30 blur-[120px] rounded-full"></div>
+        <div class="absolute top-1/2 left-1/4 w-[400px] h-[400px] bg-pink-900/20 blur-[100px] rounded-full"></div>
+
+        <!-- Grid Pattern Overlay -->
+        <div class="absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 40px 40px;"></div>
+
+        <!-- Content Container -->
+        <div class="relative z-10 flex w-full px-20 items-center gap-16">
+            
+            <!-- Left: Profile Placeholder -->
+            <div class="relative shrink-0">
+                <div class="w-64 h-64 rounded-full border-4 border-pink-500 shadow-[0_0_40px_rgba(236,72,153,0.4)] bg-slate-900 flex items-center justify-center overflow-hidden">
+                    <!-- REPLACE THE SRC BELOW WITH YOUR LOCAL IMAGE PATH (e.g., ./image_feb663.jpg) -->
+                    <img src="https://www.chandanshinde.com/assets/chandan-1-0vQiYmEd.jpg" alt="Profile" class="w-full h-full object-cover opacity-90 grayscale contrast-125">
+                </div>
+                <!-- Decorative Orbit Ring -->
+                <div class="absolute -inset-4 border border-cyan-500/30 rounded-full"></div>
+            </div>
+
+            <!-- Right: Text Content -->
+            <div class="flex flex-col gap-4">
+                <h1 class="text-7xl font-black text-white tracking-tight leading-none">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-500">CHANDAN</span> <br/>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-500">SHINDE</span>
+                </h1>
+                
+                <div class="h-1 w-24 bg-gradient-to-r from-pink-500 to-purple-600 rounded-full my-2"></div>
+
+                <h2 class="text-3xl font-bold text-cyan-400 tracking-wide uppercase">
+                    Senior Software Engineer
+                </h2>
+
+                <p class="text-slate-400 text-xl max-w-2xl font-light leading-relaxed">
+                    Specializing in <span class="text-pink-400 font-semibold">Java</span>, <span class="text-pink-400 font-semibold">Spring Boot</span>, Data, Cloud and more... <br/>
+                    Building scalable, low-latency large scale systems.
+                </p>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="absolute bottom-0 w-full h-2 bg-gradient-to-r from-pink-500 via-purple-500 to-cyan-500"></div>
+    </div>
+
+</body>
+</html>
